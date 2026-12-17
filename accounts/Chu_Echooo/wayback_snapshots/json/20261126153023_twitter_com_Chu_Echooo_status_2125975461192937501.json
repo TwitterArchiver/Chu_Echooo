@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2125975461192937501",
+    "created_at": "2026-11-26T15:30:23.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T16:30:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125975461192937501"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2125975461192937501",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我该如何告诉你，我好喜欢你。\n喜欢到害怕，怕失去你，怕伤害你，怕忘了你。\n怕你的新鲜感消失，怕你的偏爱转移，怕成为你的负担，怕你权衡利弊。\n一边享受着你的温柔，一边小心翼翼。\n胡思乱想，情难自已。\n我带着所有的不安，我依然好喜欢你。\n满心欢喜是你，患得患失也是你。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2125975461192937501",
+        "created_at": "2026-11-26T15:30:23.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T16:30:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125975461192937501"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125975461192937501",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我该如何告诉你，我好喜欢你。\n喜欢到害怕，怕失去你，怕伤害你，怕忘了你。\n怕你的新鲜感消失，怕你的偏爱转移，怕成为你的负担，怕你权衡利弊。\n一边享受着你的温柔，一边小心翼翼。\n胡思乱想，情难自已。\n我带着所有的不安，我依然好喜欢你。\n满心欢喜是你，患得患失也是你。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2125975461192937501",
+        "name": "阿楚",
+        "pinned_tweet_id": "2124850324376859039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1304,
+          "following_count": 84,
+          "like_count": 8159,
+          "listed_count": 2,
+          "media_count": 51,
+          "tweet_count": 3068
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

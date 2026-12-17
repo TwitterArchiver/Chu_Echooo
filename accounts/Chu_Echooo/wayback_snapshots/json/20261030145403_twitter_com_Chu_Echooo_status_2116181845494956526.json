@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2116181845494956526",
+    "created_at": "2026-10-30T14:54:03.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T15:54:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116181845494956526"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2116181845494956526",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "other",
+    "text": "宝宝，你知道吗，RIO真的好难喝啊，又苦又涩又辣，不知道是不是因为我兑了杀虫剂的原因。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2116181845494956526",
+        "created_at": "2026-10-30T14:54:03.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T15:54:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116181845494956526"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116181845494956526",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "宝宝，你知道吗，RIO真的好难喝啊，又苦又涩又辣，不知道是不是因为我兑了杀虫剂的原因。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/间歇性人格分裂/不定时轰炸互关/爱每一个女孩/私信已关/我不高冷！",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2116181845494956526",
+        "name": "阿楚",
+        "pinned_tweet_id": "2116114193162350720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1138,
+          "following_count": 87,
+          "like_count": 7963,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 2804
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

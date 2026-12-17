@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2126939298788499715",
+    "created_at": "2026-11-29T09:25:47.000Z",
+    "display_text_range": [
+      13,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T10:25:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126970869067260325"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2000880188650143744",
+          "start": 0,
+          "username": "huanjunling"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126970869067260325",
+    "in_reply_to_user_id": "2000880188650143744",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126963932397289822",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@huanjunling 不"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2126939298788499715",
+        "created_at": "2026-11-29T09:25:47.000Z",
+        "display_text_range": [
+          13,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:25:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126970869067260325"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2000880188650143744",
+              "start": 0,
+              "username": "huanjunling"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126970869067260325",
+        "in_reply_to_user_id": "2000880188650143744",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126963932397289822",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@huanjunling 不"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000880188650143744",
+        "conversation_id": "2126939298788499715",
+        "created_at": "2026-11-29T08:58:13.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T09:58:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126963932397289822"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2033228136180219904",
+              "start": 0,
+              "username": "Chu_Echooo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126963932397289822",
+        "in_reply_to_user_id": "2033228136180219904",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 34,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126939298788499715",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chu_Echooo 好好生活吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2126970869067260325",
+        "name": "阿楚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1317,
+          "following_count": 80,
+          "like_count": 8159,
+          "listed_count": 2,
+          "media_count": 55,
+          "tweet_count": 3125
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-16T10:46:44.000Z",
+        "description": "是天上星辰落人间\n星の天より人に落ちぬ。\nA star from sky to earth descends\n@xingzhixinghuan（新号）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 71,
+                "start": 55,
+                "username": "xingzhixinghuan"
+              }
+            ]
+          }
+        },
+        "id": "2000880188650143744",
+        "is_identity_verified": false,
+        "location": "九界",
+        "most_recent_tweet_id": "2126970714528031200",
+        "name": "星之星幻",
+        "pinned_tweet_id": "2003477318455689450",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000880188650143744/1773070171",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2001240161833906176/2uCigY22_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 57,
+          "like_count": 5324,
+          "listed_count": 0,
+          "media_count": 144,
+          "tweet_count": 1961
+        },
+        "url": "",
+        "username": "huanjunling",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

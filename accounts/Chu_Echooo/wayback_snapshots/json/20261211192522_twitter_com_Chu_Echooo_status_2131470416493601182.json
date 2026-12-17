@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131470409682063360"
+      ]
+    },
+    "author_id": "2033228136180219904",
+    "conversation_id": "2131470416493601182",
+    "created_at": "2026-12-11T19:25:22.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T20:25:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131470416493601182"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/eOwv4AUK8i",
+          "end": 31,
+          "expanded_url": "https://x.com/Chu_Echooo/status/2131470416493601182/photo/1",
+          "media_key": "3_2131470409682063360",
+          "start": 8,
+          "url": "https://t.co/eOwv4AUK8i"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131470416493601182",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2131470409682063360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "呐~是墨水哦~ https://t.co/eOwv4AUK8i"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1347,
+        "media_key": "3_2131470409682063360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZSBC2pbEAAZDrv.jpg",
+        "width": 1220
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131470409682063360"
+          ]
+        },
+        "author_id": "2033228136180219904",
+        "conversation_id": "2131470416493601182",
+        "created_at": "2026-12-11T19:25:22.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T20:25:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131470416493601182"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eOwv4AUK8i",
+              "end": 31,
+              "expanded_url": "https://x.com/Chu_Echooo/status/2131470416493601182/photo/1",
+              "media_key": "3_2131470409682063360",
+              "start": 8,
+              "url": "https://t.co/eOwv4AUK8i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131470416493601182",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131470409682063360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "呐~是墨水哦~ https://t.co/eOwv4AUK8i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2131470416493601182",
+        "name": "阿楚",
+        "pinned_tweet_id": "2129732636306538608",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1316,
+          "following_count": 73,
+          "like_count": 8244,
+          "listed_count": 2,
+          "media_count": 70,
+          "tweet_count": 3194
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2124917515403092113",
+    "created_at": "2026-11-23T17:33:00.000Z",
+    "display_text_range": [
+      13,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T18:33:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124919154906181802"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2093370888725188608",
+          "start": 0,
+          "username": "paradox2716"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124919154906181802",
+    "in_reply_to_user_id": "2093370888725188608",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124917515403092113",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@paradox2716 看多没意思啊，跟我gl"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2124917515403092113",
+        "created_at": "2026-11-23T17:33:00.000Z",
+        "display_text_range": [
+          13,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T18:33:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124919154906181802"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2093370888725188608",
+              "start": 0,
+              "username": "paradox2716"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124919154906181802",
+        "in_reply_to_user_id": "2093370888725188608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124917515403092113",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@paradox2716 看多没意思啊，跟我gl"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2093370888725188608",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1334945143208611841",
+              "name": "GL"
+            }
+          }
+        ],
+        "conversation_id": "2124917515403092113",
+        "created_at": "2026-11-23T17:26:29.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T18:26:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124917515403092113"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124917515403092113",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我全家都喜欢看bl\n我全家都喜欢看bg\n我全家都喜欢看gl\n我全家都喜欢看gb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2124919154906181802",
+        "name": "阿楚",
+        "pinned_tweet_id": "2124850324376859039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1276,
+          "following_count": 84,
+          "like_count": 8125,
+          "listed_count": 2,
+          "media_count": 53,
+          "tweet_count": 3024
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-28T16:13:35.000Z",
+        "description": "是个傻纸疯纸 \n欢迎互fo！",
+        "id": "2093370888725188608",
+        "is_identity_verified": false,
+        "location": "蛋仔岛",
+        "most_recent_tweet_id": "2124917515403092113",
+        "name": "有空忧伤2.0",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093370888725188608/1787935586",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093371594936844288/DVhquIcs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16,
+          "following_count": 19,
+          "like_count": 181,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 96
+        },
+        "url": "",
+        "username": "paradox2716",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

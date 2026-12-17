@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2132656222088339479",
+    "created_at": "2026-12-15T10:12:26.000Z",
+    "display_text_range": [
+      12,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T11:12:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132780817210601964"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1050606956501643264",
+          "start": 0,
+          "username": "Se_xi_Eros"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132780817210601964",
+    "in_reply_to_user_id": "1050606956501643264",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132656222088339479",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Se_xi_Eros 生日快乐过年好中秋快乐端午安康清明快乐早上好中午好晚上好凌晨好下午六点一刻好~"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 233,
+        "media_key": "3_2132656214572204032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZi3hyGbAAAOr8_.jpg",
+        "width": 1079
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2132656222088339479",
+        "created_at": "2026-12-15T10:12:26.000Z",
+        "display_text_range": [
+          12,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T11:12:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132780817210601964"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1050606956501643264",
+              "start": 0,
+              "username": "Se_xi_Eros"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132780817210601964",
+        "in_reply_to_user_id": "1050606956501643264",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132656222088339479",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Se_xi_Eros 生日快乐过年好中秋快乐端午安康清明快乐早上好中午好晚上好凌晨好下午六点一刻好~"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132656214572204032"
+          ]
+        },
+        "author_id": "1050606956501643264",
+        "conversation_id": "2132656222088339479",
+        "created_at": "2026-12-15T01:57:20.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T02:57:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132656222088339479"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/k7L3PJL2wv",
+              "end": 142,
+              "expanded_url": "https://x.com/Se_xi_Eros/status/2132656222088339479/photo/1",
+              "media_key": "3_2132656214572204032",
+              "start": 119,
+              "url": "https://t.co/k7L3PJL2wv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132656222088339479",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132656214572204032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1555,
+          "like_count": 53,
+          "quote_count": 0,
+          "reply_count": 20,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "很神奇，莫名其妙的来到这个世界，莫名其妙活下来，认认真真交了好多好朋友，幸幸福福过到了现在。\n  我爱你们，真的好爱好爱你们。\n  从开始这场冒险已经第26年，希望在接下来的探索中我们继续并肩，未来无论如何，我会一直都在。\n  愿爱永存 https://t.co/k7L3PJL2wv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子/不约",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2132780817210601964",
+        "name": "阿楚",
+        "pinned_tweet_id": "2129732636306538608",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1387,
+          "following_count": 75,
+          "like_count": 8306,
+          "listed_count": 2,
+          "media_count": 83,
+          "tweet_count": 3280
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-12T04:39:52.000Z",
+        "description": "我在寻找，寻找一个在寻找我的人。",
+        "id": "1050606956501643264",
+        "is_identity_verified": false,
+        "location": "Dream",
+        "most_recent_tweet_id": "2132715828684693793",
+        "name": "Loooooose",
+        "pinned_tweet_id": "1962312853354119291",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1050606956501643264/1781282702",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1961388242877714432/GSljwU0c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 99,
+          "following_count": 89,
+          "like_count": 20702,
+          "listed_count": 0,
+          "media_count": 170,
+          "tweet_count": 2192
+        },
+        "url": "",
+        "username": "Se_xi_Eros",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118313719574990848"
+      ]
+    },
+    "author_id": "2033228136180219904",
+    "conversation_id": "2118313738298368028",
+    "created_at": "2026-11-05T12:05:26.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T13:05:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118313738298368028"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/sGDE9hOU2w",
+          "end": 62,
+          "expanded_url": "https://x.com/Chu_Echooo/status/2118313738298368028/photo/1",
+          "media_key": "3_2118313719574990848",
+          "start": 39,
+          "url": "https://t.co/sGDE9hOU2w"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118313738298368028",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118313719574990848"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "other",
+    "text": "我不清楚当时的自己是不是做了一个梦，\n我也不知道现在的自己究竟有没有醒过来。 https://t.co/sGDE9hOU2w"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1729,
+        "media_key": "3_2118313719574990848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXDGsoakAAT7Jr.jpg",
+        "width": 1220
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118313719574990848"
+          ]
+        },
+        "author_id": "2033228136180219904",
+        "conversation_id": "2118313738298368028",
+        "created_at": "2026-11-05T12:05:26.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:05:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118313738298368028"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sGDE9hOU2w",
+              "end": 62,
+              "expanded_url": "https://x.com/Chu_Echooo/status/2118313738298368028/photo/1",
+              "media_key": "3_2118313719574990848",
+              "start": 39,
+              "url": "https://t.co/sGDE9hOU2w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118313738298368028",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118313719574990848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "我不清楚当时的自己是不是做了一个梦，\n我也不知道现在的自己究竟有没有醒过来。 https://t.co/sGDE9hOU2w"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/间歇性人格分裂/不定时轰炸互关/爱每一个女孩/私信已关/我不高冷！",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2118313738298368028",
+        "name": "阿楚",
+        "pinned_tweet_id": "2116114193162350720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1186,
+          "following_count": 86,
+          "like_count": 7956,
+          "listed_count": 1,
+          "media_count": 26,
+          "tweet_count": 2828
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

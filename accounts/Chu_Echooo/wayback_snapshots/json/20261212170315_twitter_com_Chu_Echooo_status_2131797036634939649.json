@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2131795634529477088",
+    "created_at": "2026-12-12T17:03:15.000Z",
+    "display_text_range": [
+      10,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T18:03:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131797036634939649"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1635516217200099328",
+          "start": 0,
+          "username": "ywxqz_sy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131797036634939649",
+    "in_reply_to_user_id": "1635516217200099328",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131795634529477088",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@ywxqz_sy 阿云看我一眼，我比你恶心多了，心情有没有好一点~~"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2131795634529477088",
+        "created_at": "2026-12-12T17:03:15.000Z",
+        "display_text_range": [
+          10,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T18:03:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131797036634939649"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1635516217200099328",
+              "start": 0,
+              "username": "ywxqz_sy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131797036634939649",
+        "in_reply_to_user_id": "1635516217200099328",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131795634529477088",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@ywxqz_sy 阿云看我一眼，我比你恶心多了，心情有没有好一点~~"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1635516217200099328",
+        "conversation_id": "2131795634529477088",
+        "created_at": "2026-12-12T16:57:40.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T17:57:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131795634529477088"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131795634529477088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 53,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "我活了这么多年没有一天是不焦虑的，没发生什么事我就提前焦虑或为小事焦虑，比如看见我跟朋友聊天发的满屏幕的杂乱句子就会一直反思自己太啰嗦了太啰嗦了，然后又觉得我老爱进行无用的反思这点很值得诟病，唉最后我现在进行的是：感觉我发这么多负面情绪的推好恶心……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2131797036634939649",
+        "name": "阿楚",
+        "pinned_tweet_id": "2129732636306538608",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1357,
+          "following_count": 74,
+          "like_count": 8268,
+          "listed_count": 2,
+          "media_count": 75,
+          "tweet_count": 3228
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-14T05:40:42.000Z",
+        "description": "一朵普通飘过的云。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shuoyun16/pix",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shuoyun16/pix",
+                "start": 0,
+                "url": "https://t.co/fHscgL0pEy"
+              }
+            ]
+          }
+        },
+        "id": "1635516217200099328",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2131796239658471686",
+        "name": "朔云",
+        "pinned_tweet_id": "2050390733987971520",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1635516217200099328/1765711606",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130946953370619904/IlnlHrXB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 825,
+          "following_count": 567,
+          "like_count": 39251,
+          "listed_count": 2,
+          "media_count": 407,
+          "tweet_count": 13450
+        },
+        "url": "https://t.co/fHscgL0pEy",
+        "username": "ywxqz_sy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

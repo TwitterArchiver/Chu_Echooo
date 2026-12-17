@@ -1,0 +1,180 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2126552437079302225",
+    "created_at": "2026-11-28T05:43:05.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T06:43:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126552437079302225"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Chu_Echooo/sta…",
+          "end": 98,
+          "expanded_url": "https://twitter.com/Chu_Echooo/status/2124826766154076539",
+          "start": 75,
+          "url": "https://t.co/DtUnxm8VyY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126552437079302225",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124826766154076539",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "更更绝望的是，你喜欢了很久很久的你把整颗心都剖给了的你把所有的秘密都告诉的你把一切爱意都毫无保留公之于众的你以为是直女的女孩子，祂告诉你他是个男的。 https://t.co/DtUnxm8VyY"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2126552437079302225",
+        "created_at": "2026-11-28T05:43:05.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T06:43:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126552437079302225"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Chu_Echooo/sta…",
+              "end": 98,
+              "expanded_url": "https://twitter.com/Chu_Echooo/status/2124826766154076539",
+              "start": 75,
+              "url": "https://t.co/DtUnxm8VyY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126552437079302225",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124826766154076539",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "更更绝望的是，你喜欢了很久很久的你把整颗心都剖给了的你把所有的秘密都告诉的你把一切爱意都毫无保留公之于众的你以为是直女的女孩子，祂告诉你他是个男的。 https://t.co/DtUnxm8VyY"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2124826766154076539",
+        "created_at": "2026-11-23T11:25:53.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T12:25:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124826766154076539"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124826766154076539",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1872,
+          "like_count": 20,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "比喜欢上一个渣女更绝望的是喜欢上一个直女。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2126552437079302225",
+        "name": "阿楚",
+        "pinned_tweet_id": "2124850324376859039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1307,
+          "following_count": 81,
+          "like_count": 8160,
+          "listed_count": 2,
+          "media_count": 51,
+          "tweet_count": 3070
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

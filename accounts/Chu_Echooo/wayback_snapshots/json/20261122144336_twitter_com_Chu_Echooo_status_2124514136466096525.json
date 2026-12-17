@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2124162135186124961",
+    "created_at": "2026-11-22T14:43:36.000Z",
+    "display_text_range": [
+      8,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T15:43:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124514136466096525"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2124066581726867456",
+          "start": 0,
+          "username": "wxqtje"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124514136466096525",
+    "in_reply_to_user_id": "2124066581726867456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124501399719571497",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wxqtje 对不起，欠债太多，请你排个号。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2124162135186124961",
+        "created_at": "2026-11-22T14:43:36.000Z",
+        "display_text_range": [
+          8,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T15:43:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124514136466096525"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2124066581726867456",
+              "start": 0,
+              "username": "wxqtje"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124514136466096525",
+        "in_reply_to_user_id": "2124066581726867456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124501399719571497",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wxqtje 对不起，欠债太多，请你排个号。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2124066581726867456",
+        "conversation_id": "2124162135186124961",
+        "created_at": "2026-11-22T13:52:59.000Z",
+        "display_text_range": [
+          12,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T14:52:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124501399719571497"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2033228136180219904",
+              "start": 0,
+              "username": "Chu_Echooo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124501399719571497",
+        "in_reply_to_user_id": "2033228136180219904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124162135186124961",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chu_Echooo 我爱上你了负责吧！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2124514136466096525",
+        "name": "阿楚",
+        "pinned_tweet_id": "2070937500894519766",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1262,
+          "following_count": 84,
+          "like_count": 8094,
+          "listed_count": 2,
+          "media_count": 52,
+          "tweet_count": 2992
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-21T09:07:27.000Z",
+        "description": "こんなに安っぽい真心なんて、私は好きじゃない……",
+        "id": "2124066581726867456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124501399719571497",
+        "name": "にとってあ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124066581726867456/1795263537",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124115346999451648/iaK0zXW0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 9,
+          "like_count": 288,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 6
+        },
+        "url": "",
+        "username": "wxqtje",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

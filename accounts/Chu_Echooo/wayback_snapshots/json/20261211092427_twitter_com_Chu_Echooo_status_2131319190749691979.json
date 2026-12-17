@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2131319190749691979",
+    "created_at": "2026-12-11T09:24:27.000Z",
+    "display_text_range": [
+      0,
+      142
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T10:24:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131319190749691979"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2131319190749691979",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我确认爱的方式，是发脾气。\n我无理取闹，我胡搅蛮缠。\n喜欢看到她因为怕我生气而笨拙着急，手足无措的样子。\n争吵到窒息，心痛到崩溃，就算失去理智，也要听她边流泪边说，不要分开。\n好像只有在争执里，看到她还会包容我，心疼我，为我妥协，我才相信她还爱我。\n索取是病态的，爱是病态的，我也是。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2131319190749691979",
+        "created_at": "2026-12-11T09:24:27.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T10:24:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131319190749691979"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131319190749691979",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我确认爱的方式，是发脾气。\n我无理取闹，我胡搅蛮缠。\n喜欢看到她因为怕我生气而笨拙着急，手足无措的样子。\n争吵到窒息，心痛到崩溃，就算失去理智，也要听她边流泪边说，不要分开。\n好像只有在争执里，看到她还会包容我，心疼我，为我妥协，我才相信她还爱我。\n索取是病态的，爱是病态的，我也是。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2131319190749691979",
+        "name": "阿楚",
+        "pinned_tweet_id": "2129732636306538608",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1310,
+          "following_count": 73,
+          "like_count": 8222,
+          "listed_count": 2,
+          "media_count": 66,
+          "tweet_count": 3177
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

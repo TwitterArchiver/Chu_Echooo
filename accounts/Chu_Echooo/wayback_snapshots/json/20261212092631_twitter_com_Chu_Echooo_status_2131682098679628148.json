@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2131581051034333295",
+    "created_at": "2026-12-12T09:26:31.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T10:26:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131682098679628148"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2129635164175372288",
+          "start": 0,
+          "username": "delta10086"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131682098679628148",
+    "in_reply_to_user_id": "2129635164175372288",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131621325185950146",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@delta10086 那就同归于尽吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2131581051034333295",
+        "created_at": "2026-12-12T09:26:31.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T10:26:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131682098679628148"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2129635164175372288",
+              "start": 0,
+              "username": "delta10086"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131682098679628148",
+        "in_reply_to_user_id": "2129635164175372288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131621325185950146",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@delta10086 那就同归于尽吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2129635164175372288",
+        "conversation_id": "2131581051034333295",
+        "created_at": "2026-12-12T05:25:02.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T06:25:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131621325185950146"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2033228136180219904",
+              "start": 0,
+              "username": "Chu_Echooo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131621325185950146",
+        "in_reply_to_user_id": "2033228136180219904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131581051034333295",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chu_Echooo 你说晚了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2131682098679628148",
+        "name": "阿楚",
+        "pinned_tweet_id": "2129732636306538608",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1331,
+          "following_count": 74,
+          "like_count": 8264,
+          "listed_count": 2,
+          "media_count": 72,
+          "tweet_count": 3209
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-06T18:03:41.000Z",
+        "description": "重力系恐惧型06年天蝎妹妹头地雷男\nMBTI是ENTP and ENFP\n网上精力超级旺盛，线下是个十足的宅，不过为了追求自由经常会流浪\n戒律加身 不od 不吸烟 不割手 不约炮\n我爱人类，我祝福你们都要获得幸福\n我恨药！我恨药圈！我恨药贩子！",
+        "id": "2129635164175372288",
+        "is_identity_verified": false,
+        "location": "拉莱耶",
+        "most_recent_tweet_id": "2131621325185950146",
+        "name": "容易",
+        "pinned_tweet_id": "2130004483530952865",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2129635164175372288/1796597586",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129657110804025344/lM7OQZjs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 10,
+          "like_count": 270,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 380
+        },
+        "url": "",
+        "username": "delta10086",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

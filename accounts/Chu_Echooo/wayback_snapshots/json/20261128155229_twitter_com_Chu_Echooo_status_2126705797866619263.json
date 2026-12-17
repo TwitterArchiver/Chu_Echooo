@@ -1,0 +1,109 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2126705797866619263",
+    "created_at": "2026-11-28T15:52:29.000Z",
+    "display_text_range": [
+      0,
+      133
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T16:52:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126705797866619263"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2126705797866619263",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "他问我，\n『性别一换，是不是所有的善意都变成了恶意』。\n当然不是。\n可你明知道我喜欢女生，也知道我把你当女生，我把我所有秘密告诉你，所有伤疤揭给你，你听我说了那么多我喜欢你，我的礼物，我的心情，我的赤诚，我都给了你。\n半余年了，你告诉我，你是男生。\n你要我怎么释怀。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2126705797866619263",
+        "created_at": "2026-11-28T15:52:29.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:52:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126705797866619263"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126705797866619263",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "他问我，\n『性别一换，是不是所有的善意都变成了恶意』。\n当然不是。\n可你明知道我喜欢女生，也知道我把你当女生，我把我所有秘密告诉你，所有伤疤揭给你，你听我说了那么多我喜欢你，我的礼物，我的心情，我的赤诚，我都给了你。\n半余年了，你告诉我，你是男生。\n你要我怎么释怀。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2126705797866619263",
+        "name": "阿楚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1318,
+          "following_count": 81,
+          "like_count": 8159,
+          "listed_count": 2,
+          "media_count": 53,
+          "tweet_count": 3102
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2126910152926486549",
+    "created_at": "2026-11-29T05:24:31.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T06:24:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126910152926486549"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2126910152926486549",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我有一肚子委屈。\n是啊，只要一点点偏爱和关心，就可以让我着迷，我真是傻子。\n是我自作多情，是我一厢情愿，他从没说过自己是女生，只不过是默认我对她女孩身份的依赖，而已。\n可是从一开始这份心意就是错的啊，如果我知道他是男生，我怎会如此轻佻下贱又肆无忌惮？\n嘲笑吧，责怪吧，都是我的错。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2126910152926486549",
+        "created_at": "2026-11-29T05:24:31.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T06:24:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126910152926486549"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126910152926486549",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我有一肚子委屈。\n是啊，只要一点点偏爱和关心，就可以让我着迷，我真是傻子。\n是我自作多情，是我一厢情愿，他从没说过自己是女生，只不过是默认我对她女孩身份的依赖，而已。\n可是从一开始这份心意就是错的啊，如果我知道他是男生，我怎会如此轻佻下贱又肆无忌惮？\n嘲笑吧，责怪吧，都是我的错。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2126910152926486549",
+        "name": "阿楚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1317,
+          "following_count": 80,
+          "like_count": 8159,
+          "listed_count": 2,
+          "media_count": 54,
+          "tweet_count": 3115
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

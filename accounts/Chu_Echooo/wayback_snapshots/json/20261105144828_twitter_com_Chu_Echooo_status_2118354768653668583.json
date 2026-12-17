@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2118344160793288738",
+    "created_at": "2026-11-05T14:48:28.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T15:48:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118354768653668583"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2118354768653668583",
+    "in_reply_to_user_id": "2033228136180219904",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118344160793288738",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "亲爱的，给我发消息的时候，可以附上你想要的署名，不然我写的时候默认就是你当前的昵称了。还有，这可能是我这辈子最后一次收到你的消息了，谢谢你。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2098,
+        "media_key": "3_2118344120465043456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXewQxbMAALMRM.jpg",
+        "width": 3883
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2118344160793288738",
+        "created_at": "2026-11-05T14:48:28.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T15:48:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118354768653668583"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118354768653668583",
+        "in_reply_to_user_id": "2033228136180219904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118344160793288738",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "亲爱的，给我发消息的时候，可以附上你想要的署名，不然我写的时候默认就是你当前的昵称了。还有，这可能是我这辈子最后一次收到你的消息了，谢谢你。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118344120465043456"
+          ]
+        },
+        "author_id": "2033228136180219904",
+        "conversation_id": "2118344160793288738",
+        "created_at": "2026-11-05T14:06:19.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T15:06:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118344160793288738"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rt7kl45dXc",
+              "end": 165,
+              "expanded_url": "https://x.com/Chu_Echooo/status/2118344160793288738/photo/1",
+              "media_key": "3_2118344120465043456",
+              "start": 142,
+              "url": "https://t.co/rt7kl45dXc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118344160793288738",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118344120465043456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 306,
+          "like_count": 29,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "陌生人，或者请允许我喊你一声，宝宝。如果你看到这条推文，给我留个言吧，我想写进记事本里。\n一句话，一首诗，一阕词，一段文字，你喜欢的，你想说的，私信发给我，附上你想要的署名。\n可能写得不好看，手会抖，你不要嫌弃。\n不知道还能坚持多久，或许这些零碎的文字，能证明我曾来过，我曾遇见你。 https://t.co/rt7kl45dXc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/间歇性人格分裂/不定时轰炸互关/爱每一个女孩/私信已关/我不高冷！",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2118354768653668583",
+        "name": "阿楚",
+        "pinned_tweet_id": "2118344160793288738",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1189,
+          "following_count": 86,
+          "like_count": 7956,
+          "listed_count": 1,
+          "media_count": 27,
+          "tweet_count": 2831
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

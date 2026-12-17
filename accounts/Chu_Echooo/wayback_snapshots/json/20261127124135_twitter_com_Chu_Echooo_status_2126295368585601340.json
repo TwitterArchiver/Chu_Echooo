@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2126295368585601340",
+    "created_at": "2026-11-27T12:41:35.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T13:41:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126295368585601340"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2126295368585601340",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "你真的需要我吗？\n我看起来是个很冷的人吗？\n你知道吗，我需要时时刻刻确认你对我的偏爱。\n我想要睡前有你的晚安，睡醒有你的早安。\n我真的好喜欢打开手机便是你铺天盖地的消息，填满我们不能时刻在一起的空缺。\n我甚至想占有你所有的碎片时间。\n不要好久都不回我的消息，\n爱就是要千百遍回应。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2126295368585601340",
+        "created_at": "2026-11-27T12:41:35.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T13:41:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126295368585601340"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126295368585601340",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你真的需要我吗？\n我看起来是个很冷的人吗？\n你知道吗，我需要时时刻刻确认你对我的偏爱。\n我想要睡前有你的晚安，睡醒有你的早安。\n我真的好喜欢打开手机便是你铺天盖地的消息，填满我们不能时刻在一起的空缺。\n我甚至想占有你所有的碎片时间。\n不要好久都不回我的消息，\n爱就是要千百遍回应。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2126295368585601340",
+        "name": "阿楚",
+        "pinned_tweet_id": "2124850324376859039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1308,
+          "following_count": 85,
+          "like_count": 8157,
+          "listed_count": 2,
+          "media_count": 52,
+          "tweet_count": 3074
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

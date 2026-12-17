@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118358620471742464"
+      ]
+    },
+    "author_id": "2033228136180219904",
+    "conversation_id": "2118358635550294385",
+    "created_at": "2026-11-05T15:03:50.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T16:03:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118358635550294385"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/6LB9VL6wj7",
+          "end": 113,
+          "expanded_url": "https://x.com/Chu_Echooo/status/2118358635550294385/photo/1",
+          "media_key": "3_2118358620471742464",
+          "start": 90,
+          "url": "https://t.co/6LB9VL6wj7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118358635550294385",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118358620471742464"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "other",
+    "text": "关了灯，在哭。难看死了。\n今天吃的半份烤冷面，全吐了。\n没有人可以说。\n朋友打电话过来，要伪装。\n其实如果不翻墙，\n就闷在心里，什么都不说，\n是不是情绪也不会这么翻涌，如此脆弱。 https://t.co/6LB9VL6wj7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 585,
+        "media_key": "3_2118358620471742464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXr8Rga0AAXElM.jpg",
+        "width": 1107
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118358620471742464"
+          ]
+        },
+        "author_id": "2033228136180219904",
+        "conversation_id": "2118358635550294385",
+        "created_at": "2026-11-05T15:03:50.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T16:03:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118358635550294385"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6LB9VL6wj7",
+              "end": 113,
+              "expanded_url": "https://x.com/Chu_Echooo/status/2118358635550294385/photo/1",
+              "media_key": "3_2118358620471742464",
+              "start": 90,
+              "url": "https://t.co/6LB9VL6wj7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118358635550294385",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118358620471742464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "关了灯，在哭。难看死了。\n今天吃的半份烤冷面，全吐了。\n没有人可以说。\n朋友打电话过来，要伪装。\n其实如果不翻墙，\n就闷在心里，什么都不说，\n是不是情绪也不会这么翻涌，如此脆弱。 https://t.co/6LB9VL6wj7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/间歇性人格分裂/不定时轰炸互关/爱每一个女孩/私信已关/我不高冷！",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2118358635550294385",
+        "name": "阿楚",
+        "pinned_tweet_id": "2118344160793288738",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1189,
+          "following_count": 86,
+          "like_count": 7956,
+          "listed_count": 1,
+          "media_count": 28,
+          "tweet_count": 2832
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

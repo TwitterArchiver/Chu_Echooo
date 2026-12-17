@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2132830771610366333",
+    "created_at": "2026-12-15T21:31:46.000Z",
+    "display_text_range": [
+      14,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T22:31:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132951775070298481"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2015087781744443393",
+          "start": 0,
+          "username": "31666888love"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132951775070298481",
+    "in_reply_to_user_id": "2015087781744443393",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132923102321676679",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@31666888love 还好我是吃完辣撕的，我真聪明啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2132830771610366333",
+        "created_at": "2026-12-15T21:31:46.000Z",
+        "display_text_range": [
+          14,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T22:31:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132951775070298481"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2015087781744443393",
+              "start": 0,
+              "username": "31666888love"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132951775070298481",
+        "in_reply_to_user_id": "2015087781744443393",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132923102321676679",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@31666888love 还好我是吃完辣撕的，我真聪明啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2015087781744443393",
+        "conversation_id": "2132830771610366333",
+        "created_at": "2026-12-15T19:37:50.000Z",
+        "display_text_range": [
+          12,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T20:37:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132923102321676679"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2033228136180219904",
+              "start": 0,
+              "username": "Chu_Echooo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132923102321676679",
+        "in_reply_to_user_id": "2033228136180219904",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132830771610366333",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chu_Echooo 撕的时候有多爽撕完吃辣的就有多痛😶"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子/不约",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2132951775070298481",
+        "name": "阿楚",
+        "pinned_tweet_id": "2129732636306538608",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1388,
+          "following_count": 75,
+          "like_count": 8314,
+          "listed_count": 2,
+          "media_count": 85,
+          "tweet_count": 3290
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-24T15:42:35.000Z",
+        "description": "推止于推 | 无🚪不收钱 喜欢我就夸我吧嘿嘿 | 纯发疯 发想发的 | 私信请礼貌 欢迎和我聊天 | 谢谢你的关注 | 防丢@justsleep_111",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 76,
+                "start": 62,
+                "username": "justsleep_111"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/3131407",
+                "end": 23,
+                "expanded_url": "https://ngl.link/3131407",
+                "start": 0,
+                "url": "https://t.co/3EL9T1gn8W"
+              }
+            ]
+          }
+        },
+        "id": "2015087781744443393",
+        "is_identity_verified": false,
+        "location": "🛏️",
+        "most_recent_tweet_id": "2132926894169612571",
+        "name": "阴湿老猫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2015087781744443393/1790344783",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103484517109633024/EyCDVxTT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1565,
+          "following_count": 187,
+          "like_count": 6930,
+          "listed_count": 6,
+          "media_count": 131,
+          "tweet_count": 1381
+        },
+        "url": "https://t.co/3EL9T1gn8W",
+        "username": "31666888love",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

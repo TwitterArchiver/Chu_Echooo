@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118653222235865088"
+      ]
+    },
+    "author_id": "2033228136180219904",
+    "conversation_id": "2118653230750294078",
+    "created_at": "2026-11-06T10:34:27.000Z",
+    "display_text_range": [
+      0,
+      142
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T11:34:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118653230750294078"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/54YBRmLG8z",
+          "end": 166,
+          "expanded_url": "https://x.com/Chu_Echooo/status/2118653230750294078/photo/1",
+          "media_key": "3_2118653222235865088",
+          "start": 143,
+          "url": "https://t.co/54YBRmLG8z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118653230750294078",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118653222235865088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "other",
+    "text": "梯子快到期了，应该不会续了。\n太贵啦，能买好几片药了。\n谢谢各位陪我胡闹这么久，很高兴认识你们。\n如果还有什么想跟我说的，别惹我哭就行。\n如果曾在某个时刻有让你喜欢了我一下，如果在未来的某个时刻你会偶尔想起我，不虚此行，我的荣幸。\n抱歉，出现在你的生命里，离开时却不经你同意，叨扰了。 https://t.co/54YBRmLG8z"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1430,
+        "media_key": "3_2118653222235865088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWb34WmbAAA_OtK.jpg",
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118653222235865088"
+          ]
+        },
+        "author_id": "2033228136180219904",
+        "conversation_id": "2118653230750294078",
+        "created_at": "2026-11-06T10:34:27.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T11:34:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118653230750294078"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/54YBRmLG8z",
+              "end": 166,
+              "expanded_url": "https://x.com/Chu_Echooo/status/2118653230750294078/photo/1",
+              "media_key": "3_2118653222235865088",
+              "start": 143,
+              "url": "https://t.co/54YBRmLG8z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118653230750294078",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118653222235865088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "梯子快到期了，应该不会续了。\n太贵啦，能买好几片药了。\n谢谢各位陪我胡闹这么久，很高兴认识你们。\n如果还有什么想跟我说的，别惹我哭就行。\n如果曾在某个时刻有让你喜欢了我一下，如果在未来的某个时刻你会偶尔想起我，不虚此行，我的荣幸。\n抱歉，出现在你的生命里，离开时却不经你同意，叨扰了。 https://t.co/54YBRmLG8z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/间歇性人格分裂/不定时轰炸互关/爱每一个女孩/私信已关/我不高冷！",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2118653230750294078",
+        "name": "阿楚",
+        "pinned_tweet_id": "2118344160793288738",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1191,
+          "following_count": 87,
+          "like_count": 7943,
+          "listed_count": 1,
+          "media_count": 39,
+          "tweet_count": 2846
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

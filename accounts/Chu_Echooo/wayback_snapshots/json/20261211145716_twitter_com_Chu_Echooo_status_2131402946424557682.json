@@ -1,0 +1,126 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2131402946424557682",
+    "created_at": "2026-12-11T14:57:16.000Z",
+    "display_text_range": [
+      0,
+      142
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T15:57:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131402946424557682"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 142,
+          "start": 139,
+          "tag": "le"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131402946424557682",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "找个老婆，\n不听话扣死你，惹我生气扣死你，冷暴力我扣死你，敢威胁我扣死你，不好好吃饭扣死你，半夜不回家扣死你，撒谎扣死你，乱发脾气扣死你，忽冷忽热扣死你，回消息太慢扣死你，敢加别的女生微信扣死你，跟前任不断联扣死你，说了晚安还去打游戏扣死你，敢去拉吧扣死你，不让我扣就扣死你。\n#le"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2131402946424557682",
+        "created_at": "2026-12-11T14:57:16.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T15:57:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131402946424557682"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 142,
+              "start": 139,
+              "tag": "le"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131402946424557682",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "找个老婆，\n不听话扣死你，惹我生气扣死你，冷暴力我扣死你，敢威胁我扣死你，不好好吃饭扣死你，半夜不回家扣死你，撒谎扣死你，乱发脾气扣死你，忽冷忽热扣死你，回消息太慢扣死你，敢加别的女生微信扣死你，跟前任不断联扣死你，说了晚安还去打游戏扣死你，敢去拉吧扣死你，不让我扣就扣死你。\n#le"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2131402946424557682",
+        "name": "阿楚",
+        "pinned_tweet_id": "2129732636306538608",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1310,
+          "following_count": 73,
+          "like_count": 8240,
+          "listed_count": 2,
+          "media_count": 67,
+          "tweet_count": 3189
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

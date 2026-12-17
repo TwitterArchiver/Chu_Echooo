@@ -1,0 +1,188 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122653078436663296"
+      ]
+    },
+    "author_id": "2033228136180219904",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2122653105124933945",
+    "created_at": "2026-11-17T11:28:31.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T12:28:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122653105124933945"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/4L3hyMcMg9",
+          "end": 51,
+          "expanded_url": "https://x.com/Chu_Echooo/status/2122653105124933945/photo/1",
+          "media_key": "3_2122653078436663296",
+          "start": 28,
+          "url": "https://t.co/4L3hyMcMg9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122653105124933945",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122653078436663296"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "甚至在思考，哪一把痛苦会少一些，哪个地方痛感会轻一点。 https://t.co/4L3hyMcMg9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2122653078436663296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXUtuoGbUAAGMXA.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122653078436663296"
+          ]
+        },
+        "author_id": "2033228136180219904",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2122653105124933945",
+        "created_at": "2026-11-17T11:28:31.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T12:28:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122653105124933945"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4L3hyMcMg9",
+              "end": 51,
+              "expanded_url": "https://x.com/Chu_Echooo/status/2122653105124933945/photo/1",
+              "media_key": "3_2122653078436663296",
+              "start": 28,
+              "url": "https://t.co/4L3hyMcMg9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122653105124933945",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122653078436663296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "甚至在思考，哪一把痛苦会少一些，哪个地方痛感会轻一点。 https://t.co/4L3hyMcMg9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/间歇性人格分裂/不定时轰炸互关/爱每一个女孩/私信已关/我不高冷！",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2122653105124933945",
+        "name": "阿楚",
+        "pinned_tweet_id": "2070937500894519766",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1211,
+          "following_count": 86,
+          "like_count": 7998,
+          "listed_count": 2,
+          "media_count": 45,
+          "tweet_count": 2882
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2132026887304061374",
+    "created_at": "2026-12-13T08:17:29.000Z",
+    "display_text_range": [
+      11,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T09:17:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132027113003680096"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2103129202447069184",
+          "start": 0,
+          "username": "yuminowww"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132027113003680096",
+    "in_reply_to_user_id": "2103129202447069184",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132026887304061374",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuminowww 有的宝宝，你照照镜子~"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1907,
+        "media_key": "3_2132026837534384128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZ7HN7WIAAa_Gm.jpg",
+        "width": 1078
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2132026853611147264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZ7IJ0WEAAYXhC.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2132026887304061374",
+        "created_at": "2026-12-13T08:17:29.000Z",
+        "display_text_range": [
+          11,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T09:17:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132027113003680096"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2103129202447069184",
+              "start": 0,
+              "username": "yuminowww"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132027113003680096",
+        "in_reply_to_user_id": "2103129202447069184",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132026887304061374",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuminowww 有的宝宝，你照照镜子~"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132026837534384128",
+            "3_2132026853611147264"
+          ]
+        },
+        "author_id": "2103129202447069184",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132026887304061374",
+        "created_at": "2026-12-13T08:16:35.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T09:16:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132026887304061374"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GJoIjN9rwA",
+              "end": 41,
+              "expanded_url": "https://x.com/yuminowww/status/2132026887304061374/photo/1",
+              "media_key": "3_2132026837534384128",
+              "start": 18,
+              "url": "https://t.co/GJoIjN9rwA"
+            },
+            {
+              "display_url": "pic.x.com/GJoIjN9rwA",
+              "end": 41,
+              "expanded_url": "https://x.com/yuminowww/status/2132026887304061374/photo/2",
+              "media_key": "3_2132026853611147264",
+              "start": 18,
+              "url": "https://t.co/GJoIjN9rwA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132026887304061374",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132026837534384128"
+          },
+          {
+            "media_key": "3_2132026853611147264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这个世界上根本没有这样的脆皮走地鸡 https://t.co/GJoIjN9rwA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子/不约",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2132027113003680096",
+        "name": "阿楚",
+        "pinned_tweet_id": "2129732636306538608",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1367,
+          "following_count": 75,
+          "like_count": 8278,
+          "listed_count": 2,
+          "media_count": 79,
+          "tweet_count": 3250
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-24T14:29:20.000Z",
+        "description": "08丨苦逼女高一枚丨这里yuk丨4.00刷新版丨前三个号都飞升了！丨纯绿丨乱七八糟碎碎念丨欢迎来我的小小世界(｡ì  í｡)！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yukomo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yukomo",
+                "start": 0,
+                "url": "https://t.co/HubUudVclr"
+              }
+            ]
+          }
+        },
+        "id": "2103129202447069184",
+        "is_identity_verified": false,
+        "location": "你心脏的0.01mm",
+        "most_recent_tweet_id": "2132026887304061374",
+        "name": "yukomo丨4.0版",
+        "pinned_tweet_id": "2109164702085566597",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103129202447069184/1790260444",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116790030194896896/36dvh307_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 276,
+          "following_count": 81,
+          "like_count": 3392,
+          "listed_count": 0,
+          "media_count": 161,
+          "tweet_count": 937
+        },
+        "url": "https://t.co/HubUudVclr",
+        "username": "yuminowww",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117958478421745664"
+      ]
+    },
+    "author_id": "2033228136180219904",
+    "conversation_id": "2117958497245769900",
+    "created_at": "2026-11-04T12:33:50.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T13:33:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117958497245769900"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/dCRO1wFKen",
+          "end": 23,
+          "expanded_url": "https://x.com/Chu_Echooo/status/2117958497245769900/photo/1",
+          "media_key": "3_2117958478421745664",
+          "start": 0,
+          "url": "https://t.co/dCRO1wFKen"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117958497245769900",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2117958478421745664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "other",
+    "text": "https://t.co/dCRO1wFKen"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2117958478421745664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSAA8Na4AAaq0A.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117958478421745664"
+          ]
+        },
+        "author_id": "2033228136180219904",
+        "conversation_id": "2117958497245769900",
+        "created_at": "2026-11-04T12:33:50.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:33:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117958497245769900"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dCRO1wFKen",
+              "end": 23,
+              "expanded_url": "https://x.com/Chu_Echooo/status/2117958497245769900/photo/1",
+              "media_key": "3_2117958478421745664",
+              "start": 0,
+              "url": "https://t.co/dCRO1wFKen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117958497245769900",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117958478421745664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "https://t.co/dCRO1wFKen"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/间歇性人格分裂/不定时轰炸互关/爱每一个女孩/私信已关/我不高冷！",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2117958497245769900",
+        "name": "阿楚",
+        "pinned_tweet_id": "2116114193162350720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1178,
+          "following_count": 85,
+          "like_count": 7960,
+          "listed_count": 1,
+          "media_count": 24,
+          "tweet_count": 2820
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

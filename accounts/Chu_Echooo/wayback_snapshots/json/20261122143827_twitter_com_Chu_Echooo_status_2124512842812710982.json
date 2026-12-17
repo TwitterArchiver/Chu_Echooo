@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124512762173026304"
+      ]
+    },
+    "author_id": "2033228136180219904",
+    "conversation_id": "2124162135186124961",
+    "created_at": "2026-11-22T14:38:27.000Z",
+    "display_text_range": [
+      11,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T15:38:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124512842812710982"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2103129202447069184",
+          "start": 0,
+          "username": "yuminowww"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8DYLc8prZy",
+          "end": 60,
+          "expanded_url": "https://x.com/Chu_Echooo/status/2124512842812710982/photo/1",
+          "media_key": "3_2124512762173026304",
+          "start": 37,
+          "url": "https://t.co/8DYLc8prZy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124512842812710982",
+    "in_reply_to_user_id": "2103129202447069184",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124512762173026304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124506607254135153",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuminowww 解释一下吧，也不知道1.0，2.0和3.0还有多少 https://t.co/8DYLc8prZy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2128,
+        "media_key": "3_2124512762173026304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXvJGd4bcAAxmeW.jpg",
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124512762173026304"
+          ]
+        },
+        "author_id": "2033228136180219904",
+        "conversation_id": "2124162135186124961",
+        "created_at": "2026-11-22T14:38:27.000Z",
+        "display_text_range": [
+          11,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T15:38:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124512842812710982"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2103129202447069184",
+              "start": 0,
+              "username": "yuminowww"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8DYLc8prZy",
+              "end": 60,
+              "expanded_url": "https://x.com/Chu_Echooo/status/2124512842812710982/photo/1",
+              "media_key": "3_2124512762173026304",
+              "start": 37,
+              "url": "https://t.co/8DYLc8prZy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124512842812710982",
+        "in_reply_to_user_id": "2103129202447069184",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124512762173026304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124506607254135153",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuminowww 解释一下吧，也不知道1.0，2.0和3.0还有多少 https://t.co/8DYLc8prZy"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2103129202447069184",
+        "conversation_id": "2124162135186124961",
+        "created_at": "2026-11-22T14:13:41.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T15:13:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124506607254135153"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2033228136180219904",
+              "start": 0,
+              "username": "Chu_Echooo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124506607254135153",
+        "in_reply_to_user_id": "2033228136180219904",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124497200076165398",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chu_Echooo 你是only one！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2124512842812710982",
+        "name": "阿楚",
+        "pinned_tweet_id": "2070937500894519766",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1262,
+          "following_count": 84,
+          "like_count": 8094,
+          "listed_count": 2,
+          "media_count": 52,
+          "tweet_count": 2986
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-24T14:29:20.000Z",
+        "description": "08丨苦逼女高一枚丨这里yuk丨4.00刷新版丨前三个号都飞升了！丨纯绿丨乱七八糟碎碎念丨欢迎来我的小小世界(｡ì  í｡)！丨欢迎投喂助力uu小吱的成长丨sub丨赞赏码在置顶评论",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yukomo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yukomo",
+                "start": 0,
+                "url": "https://t.co/HubUudVclr"
+              }
+            ]
+          }
+        },
+        "id": "2103129202447069184",
+        "is_identity_verified": false,
+        "location": "你心脏的0.01mm",
+        "most_recent_tweet_id": "2124506607254135153",
+        "name": "yukomo丨4.0版",
+        "pinned_tweet_id": "2109164702085566597",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103129202447069184/1790260444",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116790030194896896/36dvh307_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 150,
+          "following_count": 76,
+          "like_count": 2700,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 750
+        },
+        "url": "https://t.co/HubUudVclr",
+        "username": "yuminowww",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

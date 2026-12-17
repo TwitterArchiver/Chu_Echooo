@@ -1,0 +1,109 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2130113382745542757",
+    "created_at": "2026-12-08T01:33:00.000Z",
+    "display_text_range": [
+      0,
+      114
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T02:33:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130113382745542757"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2130113382745542757",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "不出门手抖没什么，时不时喘不过气无所谓，莫名其妙的头晕没关系，我可以蜷缩在床上，躲进被子里。\n带着我的无助和狼狈。\n控制不住情绪就放大它，让它膨胀，让它繁殖，包围我，撕碎我，吞噬我。\n没关系，我什么都不需要。\n我和我必须死一个。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2130113382745542757",
+        "created_at": "2026-12-08T01:33:00.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T02:33:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130113382745542757"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130113382745542757",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不出门手抖没什么，时不时喘不过气无所谓，莫名其妙的头晕没关系，我可以蜷缩在床上，躲进被子里。\n带着我的无助和狼狈。\n控制不住情绪就放大它，让它膨胀，让它繁殖，包围我，撕碎我，吞噬我。\n没关系，我什么都不需要。\n我和我必须死一个。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2130113382745542757",
+        "name": "阿楚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1312,
+          "following_count": 74,
+          "like_count": 8187,
+          "listed_count": 2,
+          "media_count": 60,
+          "tweet_count": 3150
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124715523372183553",
+        "3_2124715530796109824"
+      ]
+    },
+    "author_id": "2033228136180219904",
+    "conversation_id": "2124715542380781836",
+    "created_at": "2026-11-23T04:03:55.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T05:03:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124715542380781836"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ksU90laf4j",
+          "end": 61,
+          "expanded_url": "https://x.com/Chu_Echooo/status/2124715542380781836/photo/1",
+          "media_key": "3_2124715523372183553",
+          "start": 38,
+          "url": "https://t.co/ksU90laf4j"
+        },
+        {
+          "display_url": "pic.x.com/ksU90laf4j",
+          "end": 61,
+          "expanded_url": "https://x.com/Chu_Echooo/status/2124715542380781836/photo/2",
+          "media_key": "3_2124715530796109824",
+          "start": 38,
+          "url": "https://t.co/ksU90laf4j"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124715542380781836",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124715523372183553"
+      },
+      {
+        "media_key": "3_2124715530796109824"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "有个傻子连续给我转了好几次，你妈的钱多你去捐卫生巾啊，你去给流浪猫做绝育啊 https://t.co/ksU90laf4j"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1471,
+        "media_key": "3_2124715523372183553",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyBguNbcAEMt9I.jpg",
+        "width": 1220
+      },
+      {
+        "height": 1737,
+        "media_key": "3_2124715530796109824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyBhJ3bkAAYtMz.jpg",
+        "width": 1074
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124715523372183553",
+            "3_2124715530796109824"
+          ]
+        },
+        "author_id": "2033228136180219904",
+        "conversation_id": "2124715542380781836",
+        "created_at": "2026-11-23T04:03:55.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T05:03:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124715542380781836"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ksU90laf4j",
+              "end": 61,
+              "expanded_url": "https://x.com/Chu_Echooo/status/2124715542380781836/photo/1",
+              "media_key": "3_2124715523372183553",
+              "start": 38,
+              "url": "https://t.co/ksU90laf4j"
+            },
+            {
+              "display_url": "pic.x.com/ksU90laf4j",
+              "end": 61,
+              "expanded_url": "https://x.com/Chu_Echooo/status/2124715542380781836/photo/2",
+              "media_key": "3_2124715530796109824",
+              "start": 38,
+              "url": "https://t.co/ksU90laf4j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124715542380781836",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124715523372183553"
+          },
+          {
+            "media_key": "3_2124715530796109824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有个傻子连续给我转了好几次，你妈的钱多你去捐卫生巾啊，你去给流浪猫做绝育啊 https://t.co/ksU90laf4j"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2124715542380781836",
+        "name": "阿楚",
+        "pinned_tweet_id": "2070937500894519766",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1267,
+          "following_count": 84,
+          "like_count": 8094,
+          "listed_count": 2,
+          "media_count": 54,
+          "tweet_count": 3009
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

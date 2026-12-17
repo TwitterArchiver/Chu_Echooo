@@ -1,0 +1,109 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2126632091098157061",
+    "created_at": "2026-11-28T10:59:36.000Z",
+    "display_text_range": [
+      0,
+      137
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T11:59:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126632091098157061"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2126632091098157061",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我睡醒了。\n骗你们的，不会死的，没有吞药，只是服药。\n一整晚都没有睡，为了等一个回答，刚刚才睡了一小会儿。\n我怎么可能用他的错误惩罚我自己，我为什么要为了他死。\n那我的钱不是白花了，药不是白吃了，mect不是白做了，我还有楚点点呢。\n我好困，我再睡一会儿，等我醒来陪你们玩。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2126632091098157061",
+        "created_at": "2026-11-28T10:59:36.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:59:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126632091098157061"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126632091098157061",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我睡醒了。\n骗你们的，不会死的，没有吞药，只是服药。\n一整晚都没有睡，为了等一个回答，刚刚才睡了一小会儿。\n我怎么可能用他的错误惩罚我自己，我为什么要为了他死。\n那我的钱不是白花了，药不是白吃了，mect不是白做了，我还有楚点点呢。\n我好困，我再睡一会儿，等我醒来陪你们玩。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2126632091098157061",
+        "name": "阿楚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1310,
+          "following_count": 81,
+          "like_count": 8159,
+          "listed_count": 2,
+          "media_count": 53,
+          "tweet_count": 3089
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2131402946424557682",
+    "created_at": "2026-12-12T04:59:06.000Z",
+    "display_text_range": [
+      8,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T05:59:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131614801285828703"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2115379541443284992",
+          "start": 0,
+          "username": "u7fznm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131614801285828703",
+    "in_reply_to_user_id": "2115379541443284992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131584075123372499",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@u7fznm 为什么要后任，大胆点我不就是现任了吗？不喜欢吗？害怕了吗？哭？哭也不哄，哭也不停。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2131402946424557682",
+        "created_at": "2026-12-12T04:59:06.000Z",
+        "display_text_range": [
+          8,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T05:59:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131614801285828703"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2115379541443284992",
+              "start": 0,
+              "username": "u7fznm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131614801285828703",
+        "in_reply_to_user_id": "2115379541443284992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131584075123372499",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@u7fznm 为什么要后任，大胆点我不就是现任了吗？不喜欢吗？害怕了吗？哭？哭也不哄，哭也不停。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2115379541443284992",
+        "conversation_id": "2131402946424557682",
+        "created_at": "2026-12-12T02:57:01.000Z",
+        "display_text_range": [
+          12,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T03:57:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131584075123372499"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2033228136180219904",
+              "start": 0,
+              "username": "Chu_Echooo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131584075123372499",
+        "in_reply_to_user_id": "2033228136180219904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 216,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131402946424557682",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chu_Echooo 我后任也是这样的😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2131614801285828703",
+        "name": "阿楚",
+        "pinned_tweet_id": "2129732636306538608",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1322,
+          "following_count": 74,
+          "like_count": 8252,
+          "listed_count": 2,
+          "media_count": 72,
+          "tweet_count": 3202
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-28T09:47:43.000Z",
+        "description": "le m0 许愿遇到一个温柔年上长发姐姐要是御姐就更好了嘿嘿",
+        "id": "2115379541443284992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131584627093708961",
+        "name": "困困",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128130123824345089/vwGote3D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 53,
+          "like_count": 184,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 52
+        },
+        "url": "",
+        "username": "u7fznm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2123682640792621264",
+    "created_at": "2026-11-22T02:49:30.000Z",
+    "display_text_range": [
+      14,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T03:49:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124334427354636582"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2111193652165033984",
+          "start": 0,
+          "username": "Theodoreells"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124334427354636582",
+    "in_reply_to_user_id": "2111193652165033984",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124259669380370717",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Theodoreells 不是"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2234,
+        "media_key": "3_2124259660291272704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXri5_5acAAwWPg.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2123682640792621264",
+        "created_at": "2026-11-22T02:49:30.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T03:49:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124334427354636582"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2111193652165033984",
+              "start": 0,
+              "username": "Theodoreells"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124334427354636582",
+        "in_reply_to_user_id": "2111193652165033984",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124259669380370717",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Theodoreells 不是"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124259660291272704"
+          ]
+        },
+        "author_id": "2111193652165033984",
+        "conversation_id": "2123682640792621264",
+        "created_at": "2026-11-21T21:52:26.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T22:52:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124259669380370717"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2033228136180219904",
+              "start": 0,
+              "username": "Chu_Echooo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3ARPhNSIph",
+              "end": 47,
+              "expanded_url": "https://x.com/Theodoreells/status/2124259669380370717/photo/1",
+              "media_key": "3_2124259660291272704",
+              "start": 24,
+              "url": "https://t.co/3ARPhNSIph"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124259669380370717",
+        "in_reply_to_user_id": "2033228136180219904",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124259660291272704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 38,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123682640792621264",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chu_Echooo 这个抖音号是你吗小姐姐 https://t.co/3ARPhNSIph"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2124334427354636582",
+        "name": "阿楚",
+        "pinned_tweet_id": "2070937500894519766",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1250,
+          "following_count": 84,
+          "like_count": 8073,
+          "listed_count": 2,
+          "media_count": 51,
+          "tweet_count": 2970
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-16T20:36:40.000Z",
+        "description": "那還是算了吧",
+        "id": "2111193652165033984",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124262821584425097",
+        "name": "Theodore",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2111193652165033984/1792183145",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124265870486867968/QRhd41KI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 1,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 2
+        },
+        "url": "",
+        "username": "Theodoreells",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

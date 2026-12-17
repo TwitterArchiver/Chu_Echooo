@@ -1,0 +1,109 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2126916350300103041",
+    "created_at": "2026-11-29T05:49:08.000Z",
+    "display_text_range": [
+      0,
+      126
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T06:49:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126916350300103041"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2126916350300103041",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我没有私底下背着谁偷偷撩人，\n我也没有骗过谁的感情，\n我更没有滥情到随随便便见一个爱一个。\n我所有的偏爱，喜欢，自嘲，讨厌，我窃以为有目共睹，我从未隐瞒。\n甚至我不堪的过往，病态的文字，对自己的厌恶和对死亡的憧憬。\n我渴望被爱，我贪恋温柔，所以我活该。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2126916350300103041",
+        "created_at": "2026-11-29T05:49:08.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T06:49:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126916350300103041"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126916350300103041",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我没有私底下背着谁偷偷撩人，\n我也没有骗过谁的感情，\n我更没有滥情到随随便便见一个爱一个。\n我所有的偏爱，喜欢，自嘲，讨厌，我窃以为有目共睹，我从未隐瞒。\n甚至我不堪的过往，病态的文字，对自己的厌恶和对死亡的憧憬。\n我渴望被爱，我贪恋温柔，所以我活该。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2126916350300103041",
+        "name": "阿楚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1317,
+          "following_count": 80,
+          "like_count": 8159,
+          "listed_count": 2,
+          "media_count": 54,
+          "tweet_count": 3116
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

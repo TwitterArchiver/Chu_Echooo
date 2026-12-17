@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125403775330578432",
+        "3_2125403783702388736",
+        "3_2125403790887325696"
+      ]
+    },
+    "author_id": "2033228136180219904",
+    "conversation_id": "2125403796499300414",
+    "created_at": "2026-11-25T01:38:47.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T02:38:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125403796499300414"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/qDUAkjkRSJ",
+          "end": 68,
+          "expanded_url": "https://x.com/Chu_Echooo/status/2125403796499300414/photo/1",
+          "media_key": "3_2125403775330578432",
+          "start": 45,
+          "url": "https://t.co/qDUAkjkRSJ"
+        },
+        {
+          "display_url": "pic.x.com/qDUAkjkRSJ",
+          "end": 68,
+          "expanded_url": "https://x.com/Chu_Echooo/status/2125403796499300414/photo/2",
+          "media_key": "3_2125403783702388736",
+          "start": 45,
+          "url": "https://t.co/qDUAkjkRSJ"
+        },
+        {
+          "display_url": "pic.x.com/qDUAkjkRSJ",
+          "end": 68,
+          "expanded_url": "https://x.com/Chu_Echooo/status/2125403796499300414/photo/3",
+          "media_key": "3_2125403790887325696",
+          "start": 45,
+          "url": "https://t.co/qDUAkjkRSJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125403796499300414",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125403775330578432"
+      },
+      {
+        "media_key": "3_2125403783702388736"
+      },
+      {
+        "media_key": "3_2125403790887325696"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "宝宝，怕你不知道，我每天都在给你发消息，如果你没收到我的消息，可能是被系统当成垃圾隐藏了 https://t.co/qDUAkjkRSJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1500,
+        "media_key": "3_2125403775330578432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7zeQjacAAdv6i.jpg",
+        "width": 1220
+      },
+      {
+        "height": 1131,
+        "media_key": "3_2125403783702388736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7zevvaIAAa3sP.jpg",
+        "width": 1220
+      },
+      {
+        "height": 1183,
+        "media_key": "3_2125403790887325696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7zfKgbkAA5ecL.jpg",
+        "width": 1220
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125403775330578432",
+            "3_2125403783702388736",
+            "3_2125403790887325696"
+          ]
+        },
+        "author_id": "2033228136180219904",
+        "conversation_id": "2125403796499300414",
+        "created_at": "2026-11-25T01:38:47.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T02:38:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125403796499300414"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qDUAkjkRSJ",
+              "end": 68,
+              "expanded_url": "https://x.com/Chu_Echooo/status/2125403796499300414/photo/1",
+              "media_key": "3_2125403775330578432",
+              "start": 45,
+              "url": "https://t.co/qDUAkjkRSJ"
+            },
+            {
+              "display_url": "pic.x.com/qDUAkjkRSJ",
+              "end": 68,
+              "expanded_url": "https://x.com/Chu_Echooo/status/2125403796499300414/photo/2",
+              "media_key": "3_2125403783702388736",
+              "start": 45,
+              "url": "https://t.co/qDUAkjkRSJ"
+            },
+            {
+              "display_url": "pic.x.com/qDUAkjkRSJ",
+              "end": 68,
+              "expanded_url": "https://x.com/Chu_Echooo/status/2125403796499300414/photo/3",
+              "media_key": "3_2125403790887325696",
+              "start": 45,
+              "url": "https://t.co/qDUAkjkRSJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125403796499300414",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125403775330578432"
+          },
+          {
+            "media_key": "3_2125403783702388736"
+          },
+          {
+            "media_key": "3_2125403790887325696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "宝宝，怕你不知道，我每天都在给你发消息，如果你没收到我的消息，可能是被系统当成垃圾隐藏了 https://t.co/qDUAkjkRSJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2125403796499300414",
+        "name": "阿楚",
+        "pinned_tweet_id": "2124850324376859039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1291,
+          "following_count": 84,
+          "like_count": 8137,
+          "listed_count": 2,
+          "media_count": 57,
+          "tweet_count": 3057
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

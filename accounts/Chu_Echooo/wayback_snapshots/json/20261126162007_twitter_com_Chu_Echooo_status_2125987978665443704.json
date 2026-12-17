@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2125987978665443704",
+    "created_at": "2026-11-26T16:20:07.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T17:20:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125987978665443704"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2125987978665443704",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我渴望拥抱。\n我想被狠狠地抱紧，我想埋进对方的颈窝里，听她的呼吸，感受她心跳的声音。\n也想要从背后被环抱，想要脊背和她的胸膛严丝合缝，双手在小腹处被完全包裹，肌肤相亲。\n不是那种随便应付一下的拥抱，是安安静静可以抱很久抱很紧的拥抱，温暖又安心。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2125987978665443704",
+        "created_at": "2026-11-26T16:20:07.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T17:20:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125987978665443704"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125987978665443704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我渴望拥抱。\n我想被狠狠地抱紧，我想埋进对方的颈窝里，听她的呼吸，感受她心跳的声音。\n也想要从背后被环抱，想要脊背和她的胸膛严丝合缝，双手在小腹处被完全包裹，肌肤相亲。\n不是那种随便应付一下的拥抱，是安安静静可以抱很久抱很紧的拥抱，温暖又安心。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2125987978665443704",
+        "name": "阿楚",
+        "pinned_tweet_id": "2124850324376859039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1305,
+          "following_count": 84,
+          "like_count": 8158,
+          "listed_count": 2,
+          "media_count": 51,
+          "tweet_count": 3069
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

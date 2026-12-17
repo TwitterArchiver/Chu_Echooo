@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2124850324376859039",
+    "created_at": "2026-11-23T12:59:29.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T13:59:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124850324376859039"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Jias227/status…",
+          "end": 81,
+          "expanded_url": "https://twitter.com/Jias227/status/2028358435168026665",
+          "start": 58,
+          "url": "https://t.co/o3Wj1w2S1g"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124850324376859039",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2028358435168026665",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "有没有喜欢我心疼我可怜我要给我打钱的，别给我了，我用不上，我要死了。\n给她，她是个很漂亮的女孩子，还能陪你打游戏。 https://t.co/o3Wj1w2S1g"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2028358425726611456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HCYtPdKa8AAkuVu.jpg",
+        "width": 1528
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2124850324376859039",
+        "created_at": "2026-11-23T12:59:29.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T13:59:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124850324376859039"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Jias227/status…",
+              "end": 81,
+              "expanded_url": "https://twitter.com/Jias227/status/2028358435168026665",
+              "start": 58,
+              "url": "https://t.co/o3Wj1w2S1g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124850324376859039",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2028358435168026665",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有没有喜欢我心疼我可怜我要给我打钱的，别给我了，我用不上，我要死了。\n给她，她是个很漂亮的女孩子，还能陪你打游戏。 https://t.co/o3Wj1w2S1g"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2028358425726611456"
+          ]
+        },
+        "author_id": "1697606014768709632",
+        "conversation_id": "2028358435168026665",
+        "created_at": "2026-03-02T06:35:10.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-03-02T07:35:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2028358435168026665"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1cXasO0aMY",
+              "end": 28,
+              "expanded_url": "https://x.com/Jias227/status/2028358435168026665/photo/1",
+              "media_key": "3_2028358425726611456",
+              "start": 5,
+              "url": "https://t.co/1cXasO0aMY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2028358435168026665",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2028358425726611456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 4955,
+          "like_count": 89,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "following",
+        "text": "喜欢这张 https://t.co/1cXasO0aMY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2124850324376859039",
+        "name": "阿楚",
+        "pinned_tweet_id": "2070937500894519766",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1272,
+          "following_count": 83,
+          "like_count": 8094,
+          "listed_count": 2,
+          "media_count": 54,
+          "tweet_count": 3020
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-01T13:43:14.000Z",
+        "description": "这里是我的日记本 绿🚪门槛@爱不是窒息\n互关可以直接➕",
+        "id": "1697606014768709632",
+        "is_identity_verified": false,
+        "location": "🚪猫粮",
+        "most_recent_tweet_id": "2124837041309646848",
+        "name": "分裂另一个我",
+        "pinned_tweet_id": "2124473803405427006",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1697606014768709632/1778014050",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114934636426248192/IPKHn9Yq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 632,
+          "following_count": 59,
+          "like_count": 104467,
+          "listed_count": 0,
+          "media_count": 233,
+          "tweet_count": 1554
+        },
+        "url": "",
+        "username": "Jias227",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

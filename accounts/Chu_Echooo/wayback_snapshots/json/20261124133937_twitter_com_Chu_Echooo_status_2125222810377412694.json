@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2125176207809679395",
+    "created_at": "2026-11-24T13:39:37.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T14:39:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125222810377412694"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1530170745816354819",
+          "start": 0,
+          "username": "YuYan_Boom"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125222810377412694",
+    "in_reply_to_user_id": "1530170745816354819",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125196101037039715",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YuYan_Boom 二老婆"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2125176207809679395",
+        "created_at": "2026-11-24T13:39:37.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:39:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125222810377412694"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1530170745816354819",
+              "start": 0,
+              "username": "YuYan_Boom"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125222810377412694",
+        "in_reply_to_user_id": "1530170745816354819",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125196101037039715",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YuYan_Boom 二老婆"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1530170745816354819",
+        "conversation_id": "2125176207809679395",
+        "created_at": "2026-11-24T11:53:29.000Z",
+        "display_text_range": [
+          12,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T12:53:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125196101037039715"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2033228136180219904",
+              "start": 0,
+              "username": "Chu_Echooo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125196101037039715",
+        "in_reply_to_user_id": "2033228136180219904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 48,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125176207809679395",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chu_Echooo 我好喜欢你呀，做我老婆好不好，抱抱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2125222810377412694",
+        "name": "阿楚",
+        "pinned_tweet_id": "2124850324376859039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1284,
+          "following_count": 84,
+          "like_count": 8126,
+          "listed_count": 2,
+          "media_count": 55,
+          "tweet_count": 3046
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-27T12:55:22.000Z",
+        "description": "我不喜欢所有争端，对立。所以谢谢，让我在自己的小世界里自high就好了 需要交流直接推文，私信基本不回 另自用的达蒙vpn：https://t.co/091PdhCBWu 挺好用的，需要的话可以试试",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tw03.damoplane1.com/#/register?cod…",
+                "end": 85,
+                "expanded_url": "https://tw03.damoplane1.com/#/register?code=Ff1h5YaM",
+                "start": 62,
+                "url": "https://t.co/091PdhCBWu"
+              }
+            ]
+          }
+        },
+        "id": "1530170745816354819",
+        "is_identity_verified": false,
+        "location": "Anaheim, CA",
+        "most_recent_tweet_id": "2125205697692582009",
+        "name": "羽砚🐾（睡不醒版",
+        "pinned_tweet_id": "2067749952902824379",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1530170745816354819/1771590668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024824090364887040/m9z-AiYC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19943,
+          "following_count": 1658,
+          "like_count": 104414,
+          "listed_count": 53,
+          "media_count": 7070,
+          "tweet_count": 102593
+        },
+        "url": "",
+        "username": "YuYan_Boom",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

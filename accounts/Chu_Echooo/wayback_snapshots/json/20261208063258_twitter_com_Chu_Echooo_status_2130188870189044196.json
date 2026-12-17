@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2130186142003937578",
+    "created_at": "2026-12-08T06:32:58.000Z",
+    "display_text_range": [
+      12,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T07:32:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130188870189044196"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1530170745816354819",
+          "start": 0,
+          "username": "YuYan_Boom"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130188870189044196",
+    "in_reply_to_user_id": "1530170745816354819",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130186142003937578",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YuYan_Boom 阿姨不哭，吹吹手指，痛痛飞走"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2130186142003937578",
+        "created_at": "2026-12-08T06:32:58.000Z",
+        "display_text_range": [
+          12,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T07:32:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130188870189044196"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1530170745816354819",
+              "start": 0,
+              "username": "YuYan_Boom"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130188870189044196",
+        "in_reply_to_user_id": "1530170745816354819",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130186142003937578",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YuYan_Boom 阿姨不哭，吹吹手指，痛痛飞走"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1530170745816354819",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2130186142003937578",
+        "created_at": "2026-12-08T06:22:07.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T07:22:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130186142003937578"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130186142003937578",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 92,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "😵‍💫我感冒了别的其实都还好\n但为什么手指每次都很疼\n所以真的就是老了\n做什么都心酸\n生病了更是心痛欲绝😭\nmd怪不得grok说我32\n更生气了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2130188870189044196",
+        "name": "阿楚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1311,
+          "following_count": 74,
+          "like_count": 8187,
+          "listed_count": 2,
+          "media_count": 60,
+          "tweet_count": 3151
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-27T12:55:22.000Z",
+        "description": "我不喜欢所有争端，对立。所以谢谢，让我在自己的小世界里自high就好了 需要交流直接推文，私信基本不回 另自用的达蒙vpn：https://t.co/091PdhCBWu 挺好用的，需要的话可以试试",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tw03.damoplane1.com/#/register?cod…",
+                "end": 85,
+                "expanded_url": "https://tw03.damoplane1.com/#/register?code=Ff1h5YaM",
+                "start": 62,
+                "url": "https://t.co/091PdhCBWu"
+              }
+            ]
+          }
+        },
+        "id": "1530170745816354819",
+        "is_identity_verified": false,
+        "location": "Anaheim, CA",
+        "most_recent_tweet_id": "2130186243204116867",
+        "name": "羽砚🐾（睡不醒版",
+        "pinned_tweet_id": "2129542925281546356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1530170745816354819/1771590668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024824090364887040/m9z-AiYC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21579,
+          "following_count": 1663,
+          "like_count": 105087,
+          "listed_count": 54,
+          "media_count": 7138,
+          "tweet_count": 103171
+        },
+        "url": "",
+        "username": "YuYan_Boom",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

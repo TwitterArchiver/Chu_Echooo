@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2131031729855234474",
+    "created_at": "2026-12-10T15:03:15.000Z",
+    "display_text_range": [
+      9,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T16:03:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131042062959288583"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1788642156111863808",
+          "start": 0,
+          "username": "22wbxsx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131042062959288583",
+    "in_reply_to_user_id": "1788642156111863808",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131031729855234474",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@22wbxsx 贰贰，诛灭我，超度我"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2131031701577150464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZLyCrmaMAA8IDH.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2131031729855234474",
+        "created_at": "2026-12-10T15:03:15.000Z",
+        "display_text_range": [
+          9,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T16:03:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131042062959288583"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1788642156111863808",
+              "start": 0,
+              "username": "22wbxsx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131042062959288583",
+        "in_reply_to_user_id": "1788642156111863808",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131031729855234474",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@22wbxsx 贰贰，诛灭我，超度我"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131031701577150464"
+          ]
+        },
+        "author_id": "1788642156111863808",
+        "conversation_id": "2131031729855234474",
+        "created_at": "2026-12-10T14:22:11.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T15:22:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131031729855234474"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gYX55FrNf0",
+              "end": 31,
+              "expanded_url": "https://x.com/22wbxsx/status/2131031729855234474/photo/1",
+              "media_key": "3_2131031701577150464",
+              "start": 8,
+              "url": "https://t.co/gYX55FrNf0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131031729855234474",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131031701577150464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 32,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "妖魔鬼怪快离开 https://t.co/gYX55FrNf0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2131042062959288583",
+        "name": "阿楚",
+        "pinned_tweet_id": "2129732636306538608",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1307,
+          "following_count": 73,
+          "like_count": 8220,
+          "listed_count": 2,
+          "media_count": 62,
+          "tweet_count": 3163
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T18:48:31.000Z",
+        "description": "",
+        "id": "1788642156111863808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131033066386956699",
+        "name": "22",
+        "pinned_tweet_id": "2126217207072116793",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788642156111863808/1794530805",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129468874047574016/M7eCcrYh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 842,
+          "following_count": 104,
+          "like_count": 32271,
+          "listed_count": 3,
+          "media_count": 1609,
+          "tweet_count": 13129
+        },
+        "url": "",
+        "username": "22wbxsx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

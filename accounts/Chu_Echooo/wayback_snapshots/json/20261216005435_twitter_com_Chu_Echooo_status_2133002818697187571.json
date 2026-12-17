@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2033228136180219904",
+    "conversation_id": "2133002818697187571",
+    "created_at": "2026-12-16T00:54:35.000Z",
+    "display_text_range": [
+      0,
+      135
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T01:54:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133002818697187571"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2133002818697187571",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "很多关系蛮好的网友慢慢变得疏远，\n自己也推开了一些人，\n这本就是双向选择的，对不对？\n可心里还是有点空空的。\n好想再收到你的消息啊。\n曾经贪心想要经营好每一份萍水相逢，\n终抵不过时间的慢慢消磨。\n告诉自己，学会接受成年人世界里的渐行渐远。\n纵然委屈，不舍，纵然心有不甘。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033228136180219904",
+        "conversation_id": "2133002818697187571",
+        "created_at": "2026-12-16T00:54:35.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T01:54:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133002818697187571"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133002818697187571",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "很多关系蛮好的网友慢慢变得疏远，\n自己也推开了一些人，\n这本就是双向选择的，对不对？\n可心里还是有点空空的。\n好想再收到你的消息啊。\n曾经贪心想要经营好每一份萍水相逢，\n终抵不过时间的慢慢消磨。\n告诉自己，学会接受成年人世界里的渐行渐远。\n纵然委屈，不舍，纵然心有不甘。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T17:05:53.000Z",
+        "description": "猫叫楚点点/乖张偏执/是个拉子/不约",
+        "id": "2033228136180219904",
+        "is_identity_verified": false,
+        "location": "电饭煲",
+        "most_recent_tweet_id": "2133002818697187571",
+        "name": "阿楚",
+        "pinned_tweet_id": "2129732636306538608",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033228136180219904/1776819645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033228351348019200/RQ5jAlv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1387,
+          "following_count": 75,
+          "like_count": 8320,
+          "listed_count": 2,
+          "media_count": 85,
+          "tweet_count": 3294
+        },
+        "url": "",
+        "username": "Chu_Echooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
